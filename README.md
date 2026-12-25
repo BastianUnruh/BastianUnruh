@@ -13,4 +13,4 @@ About me
 
 Projects
 
-This profile is a work in progress. I'll be using it to document and share selected academic and personal projects.
+- AdventOfCode2026: Streamlit app that solves Advent of Code 2026, days 1–5, in Python
